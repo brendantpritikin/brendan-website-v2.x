@@ -4,21 +4,21 @@ Hash: SHA256
 Canonical: https://www.btpritikin.com/.well-known/security.txt
 Contact: mailto:security@btpritikin.com
 Encryption: https://www.btpritikin.com/.well-known/public-key.txt
-Expires: 2026-12-18T11:50:00Z
+Expires: 2028-1-10T12:00:00Z
 Preferred-Languages: en
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCAAdFiEExbiOl1UIKugRhyoi/ocp6wuvKsIFAmlEYk4ACgkQ/ocp6wuv
-KsIFRhAAjhblb0eNOcjisRefQmqLby4umFrG3u2okPJBWjUaK7tqLxzeSipZmEdC
-4mYvEujdCnqwkNV+t/NFUVxYCtNNZFEDDss2wY3Yhcf1gYZSyQ/dQvaKwEB+25pp
-8ucEBOlzuuijJ4Php10hn8eMxHOLT02VvdVXf47jqTqNpVnihghH4RXzspaTNxg5
-kf2iA4Y65zwnmzhwkWc7H0IPM8KEzQ6Mgq4hZbEe7sT1ummwTSZ7Wohpd3ybHU0r
-UdVGMSlxHt6guCHzYdvF9yYmcx+cymU5V2dNniZX1Eszw1pKRHiMhj9LtEYrhygb
-yFwzsZfldS0/0+zhjNNz1anojsoQe2osOXBYNvu+gbMfAWKr+Cl5Afbj75mlUeaD
-lh8+kpl/7gftlb13Xvr6sqTPrHoK6V7VGQPgmxzbaNKVBb4S76d7xgWE6HOVsIKl
-ipo7fERqgY1wLVeTGG7SLqRAVdfy70BFkkp1EgQoNM3cxfzY5fYEvr8k1NErf7Sv
-AMMRdDJ/fJKVHy1v42yZn3JGeTbhjzFNOq7DG1kJTvjOeK68lq5jqez09ASqWLFV
-YgT5qWqzBnoXBpzO0nvcQAIOp8Qp1e+7gV4FwDtRHq7OFJYJZc7cbKH2M4tmS+AK
-pcyKIjEWI2Bd6Kx/gTVc0d7t1Gc5oiSwbEmHxkSlelsoAyx5o34=
-=xRah
+iQIzBAEBCAAdFiEExbiOl1UIKugRhyoi/ocp6wuvKsIFAmsjIyYACgkQ/ocp6wuv
+KsLKSg//bNi5CUVuEDa5YtJWFivNdRG+GSwAfk50b/7/Q0Bzu0Wfv/sbKOMmoC/7
+OqDzlHm0Nb3vOjTdd/+SgQRYLXrCuUswuB2vybq4spULddWU1jf/+aCWK/5N40cz
+TkQAzN2ClW4O9JG9BZGUV1Sc/zNHdNFOFcigTTRVvoBJJjxOgqNesX9qwh3qVSGo
+2bPiyPXmK0bicfxl0T2snTLcg6pvm8H+qFVq1o8iV21n0Dfk/S7PJ2eINpBvomGW
+XF6sIF8Wt15a5kvCsPM9jIAzOd9YEuJQMltXt00My1pIuIPZbziXEWf8cwE8eyPy
+AhNs4Ynke0BsQrv1TGeZQ65Qt5Aehc18Z5JnX9UrrdL294ZiiJNFhJMllM0Hv8Ro
+NxJqI4tLUwOuX7p3rx89U6e045qsFcLikdgai4qoSluK4/YCGsmhcppg7ZXe//Gu
+quMP3mdCxoN528rBkgN0lFEsbGcuuWcXE1nFxXbUwokvd4l/CggTcLgr9Z48rp0a
+Zg80SO2j1zx4lsTR5ssxJsJb7GsZh1w3w2dRFhRiR8zWuOb+ZV+tilVY77DszuB2
+qfLD/Rfj/kguDQNJgHJ304xsCxnYRDHIhLUcPwmljIjuoAZPwF5PhpsQJiC26kwd
+G+Q4P7ueM6IV/M0Rh4WCM4/Nw+RGDZ1eyRGY/Z5GuWbs+gOIVpQ=
+=Nvc6
 -----END PGP SIGNATURE-----
